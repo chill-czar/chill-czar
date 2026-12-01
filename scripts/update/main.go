@@ -58,7 +58,7 @@ func fetchApprovedOpenPRs(username string) (map[string]map[int]bool, error) {
 }
 
 func fetchRepoPRs(username, repo string) ([]PRItem, error) {
-	cmd := exec.Command("gh", "search", "prs", "--author", username, "--repo", repo, "--limit", "50", "--json", "number,state,url")
+	cmd := exec.Command("gh", "search", "prs", "--author", username, "--repo", repo, "--limit", "100", "--json", "number,state,url")
 	var stdout bytes.Buffer
 	var stderr bytes.Buffer
 	cmd.Stdout = &stdout
@@ -134,13 +134,16 @@ func buildWorkTable(username string, repos []TrackedRepo) (string, int, int, int
 
 	for _, tr := range repos {
 		var allPRs []PRItem
+		anySuccess := false
 		prs, err := fetchRepoPRs(username, tr.Repo)
 		if err == nil {
+			anySuccess = true
 			allPRs = append(allPRs, prs...)
 		}
 		for _, extraRepo := range tr.AdditionalRepos {
 			extraPRs, extraErr := fetchRepoPRs(username, extraRepo)
 			if extraErr == nil {
+				anySuccess = true
 				allPRs = append(allPRs, extraPRs...)
 			}
 		}
@@ -165,11 +168,20 @@ func buildWorkTable(username string, repos []TrackedRepo) (string, int, int, int
 				}
 			}
 
+			if len(merged) == 0 && len(approved) == 0 && len(open) == 0 {
+				continue
+			}
+
 			totalTrackedMerged += len(merged)
 			totalTrackedApproved += len(approved)
 			totalTrackedOpen += len(open)
 			status = formatRepoStatus(merged, approved, open)
+		} else if anySuccess {
+			continue
 		} else {
+			if tr.FallbackStatus == "" {
+				continue
+			}
 			status = tr.FallbackStatus
 		}
 
@@ -283,6 +295,31 @@ func main() {
 			Repo:           "argoproj/argo-cd",
 			Focus:          "Declarative GitOps continuous delivery for Kubernetes",
 			FallbackStatus: "2 merged PRs ([#31191](https://github.com/argoproj/argo-cd/pull/31191), [#31132](https://github.com/argoproj/argo-cd/pull/31132)), Active: [#31192](https://github.com/argoproj/argo-cd/pull/31192), [#31190](https://github.com/argoproj/argo-cd/pull/31190), [#31155](https://github.com/argoproj/argo-cd/pull/31155), [#31154](https://github.com/argoproj/argo-cd/pull/31154), [#31153](https://github.com/argoproj/argo-cd/pull/31153), [#31150](https://github.com/argoproj/argo-cd/pull/31150), [#31131](https://github.com/argoproj/argo-cd/pull/31131)",
+		},
+		{
+			Repo:           "kubeflow/hub",
+			Focus:          "Kubeflow Model Registry and Catalog",
+			FallbackStatus: "Active: [#3517](https://github.com/kubeflow/hub/pull/3517)",
+		},
+		{
+			Repo:           "meshery/meshsync",
+			Focus:          "Kubernetes cluster discovery and NATS sync",
+			FallbackStatus: "Approved: [#646](https://github.com/meshery/meshsync/pull/646), Active: [#645](https://github.com/meshery/meshsync/pull/645), [#643](https://github.com/meshery/meshsync/pull/643)",
+		},
+		{
+			Repo:           "meshery/meshery-operator",
+			Focus:          "Kubernetes operator for MeshSync and Broker",
+			FallbackStatus: "Active: [#981](https://github.com/meshery/meshery-operator/pull/981)",
+		},
+		{
+			Repo:           "OneBusAway/maglev",
+			Focus:          "Real-time transit API and GTFS backend in Go",
+			FallbackStatus: "Active: [#2278](https://github.com/OneBusAway/maglev/pull/2278)",
+		},
+		{
+			Repo:           "kubeflow/trainer",
+			Focus:          "Distributed AI training and fine-tuning on Kubernetes",
+			FallbackStatus: "",
 		},
 		{
 			Repo:           "google/adk-go",
