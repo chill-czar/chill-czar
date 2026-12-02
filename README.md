@@ -20,8 +20,8 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 | [lima-vm/lima](https://github.com/lima-vm/lima) | Linux VMs on macOS/Linux, container runtimes | 9 merged PRs ([#5889](https://github.com/lima-vm/lima/pull/5889), [#5887](https://github.com/lima-vm/lima/pull/5887), [#5886](https://github.com/lima-vm/lima/pull/5886), [#5856](https://github.com/lima-vm/lima/pull/5856), [#5853](https://github.com/lima-vm/lima/pull/5853), [#5851](https://github.com/lima-vm/lima/pull/5851), [#5840](https://github.com/lima-vm/lima/pull/5840), [#5839](https://github.com/lima-vm/lima/pull/5839), [#5837](https://github.com/lima-vm/lima/pull/5837)), Active: [#5922](https://github.com/lima-vm/lima/pull/5922), [#5920](https://github.com/lima-vm/lima/pull/5920), [#5919](https://github.com/lima-vm/lima/pull/5919), [#5899](https://github.com/lima-vm/lima/pull/5899), [#5897](https://github.com/lima-vm/lima/pull/5897), [#5885](https://github.com/lima-vm/lima/pull/5885), [#5884](https://github.com/lima-vm/lima/pull/5884), [#5857](https://github.com/lima-vm/lima/pull/5857), [#5855](https://github.com/lima-vm/lima/pull/5855), [#5854](https://github.com/lima-vm/lima/pull/5854), [#5852](https://github.com/lima-vm/lima/pull/5852), [#5850](https://github.com/lima-vm/lima/pull/5850), [#5834](https://github.com/lima-vm/lima/pull/5834) |
 | [meshery/meshsync](https://github.com/meshery/meshsync) | Kubernetes cluster discovery and NATS sync | Approved: [#646](https://github.com/meshery/meshsync/pull/646), Active: [#655](https://github.com/meshery/meshsync/pull/655), [#654](https://github.com/meshery/meshsync/pull/654), [#653](https://github.com/meshery/meshsync/pull/653), [#652](https://github.com/meshery/meshsync/pull/652), [#645](https://github.com/meshery/meshsync/pull/645), [#643](https://github.com/meshery/meshsync/pull/643) |
 | [meshery/meshery-operator](https://github.com/meshery/meshery-operator) | Kubernetes operator for MeshSync and Broker | Active: [#981](https://github.com/meshery/meshery-operator/pull/981) |
-| [OneBusAway/maglev](https://github.com/OneBusAway/maglev) | Real-time transit API and GTFS backend in Go | Active: [#2311](https://github.com/OneBusAway/maglev/pull/2311), [#2278](https://github.com/OneBusAway/maglev/pull/2278) |
-| [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | Declarative GitOps continuous delivery for Kubernetes | 5 merged PRs ([#31191](https://github.com/argoproj/argo-cd/pull/31191), [#31154](https://github.com/argoproj/argo-cd/pull/31154), [#31153](https://github.com/argoproj/argo-cd/pull/31153), [#31150](https://github.com/argoproj/argo-cd/pull/31150), [#31132](https://github.com/argoproj/argo-cd/pull/31132)), Approved: [#31190](https://github.com/argoproj/argo-cd/pull/31190), Active: [#31192](https://github.com/argoproj/argo-cd/pull/31192), [#31155](https://github.com/argoproj/argo-cd/pull/31155), [#31131](https://github.com/argoproj/argo-cd/pull/31131) |
+| [OneBusAway/maglev](https://github.com/OneBusAway/maglev) | Real-time transit API and GTFS backend in Go | Approved: [#2278](https://github.com/OneBusAway/maglev/pull/2278), Active: [#2311](https://github.com/OneBusAway/maglev/pull/2311) |
+| [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | Declarative GitOps continuous delivery for Kubernetes | 5 merged PRs ([#31191](https://github.com/argoproj/argo-cd/pull/31191), [#31154](https://github.com/argoproj/argo-cd/pull/31154), [#31153](https://github.com/argoproj/argo-cd/pull/31153), [#31150](https://github.com/argoproj/argo-cd/pull/31150), [#31132](https://github.com/argoproj/argo-cd/pull/31132)), Approved: [#31192](https://github.com/argoproj/argo-cd/pull/31192), [#31190](https://github.com/argoproj/argo-cd/pull/31190), [#31155](https://github.com/argoproj/argo-cd/pull/31155), Active: [#31131](https://github.com/argoproj/argo-cd/pull/31131) |
 | [google/adk-go](https://github.com/google/adk-go) | Go Agent Development Kit | 5 merged PRs ([#1470](https://github.com/google/adk-go/pull/1470), [#1353](https://github.com/google/adk-go/pull/1353), [#1351](https://github.com/google/adk-go/pull/1351), [#1349](https://github.com/google/adk-go/pull/1349), [#1320](https://github.com/google/adk-go/pull/1320)) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | CI/CD reliability agent runtime | 5 merged PRs ([#7028](https://github.com/Tracer-Cloud/opensre/pull/7028), [#7025](https://github.com/Tracer-Cloud/opensre/pull/7025), [#7018](https://github.com/Tracer-Cloud/opensre/pull/7018), [#7001](https://github.com/Tracer-Cloud/opensre/pull/7001), [#6997](https://github.com/Tracer-Cloud/opensre/pull/6997)) |
 | [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | MicroVM sandbox code execution | 1 merged PR ([#3419](https://github.com/e2b-dev/runtime/pull/3419)) |
@@ -34,8 +34,8 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 | Metric | Count |
 | :--- | :--- |
 | Merged Upstream PRs | 26 |
-| Approved Upstream PRs | 2 |
-| In-flight Upstream PRs | 26 |
+| Approved Upstream PRs | 5 |
+| In-flight Upstream PRs | 23 |
 | Tracked Ecosystems | Go, Postgres, Linux/KVM, Kubernetes |
 <!--STATS:END-->
 
@@ -50,5 +50,5 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 if you maintain a go project and have backlog issues you haven't had time to touch, ping me. i'm good for tracing runtime bugs by reading code, fixing leaks and race conditions, and writing internal infra or observability tooling.
 
 <sub><!--SYNC:START-->
-Last synced: 2026-12-02 13:23 UTC
+Last synced: 2026-12-02 13:26 UTC
 <!--SYNC:END--></sub>

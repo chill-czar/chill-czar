@@ -57,6 +57,50 @@ func fetchApprovedOpenPRs(username string) (map[string]map[int]bool, error) {
 	return approvedMap, nil
 }
 
+func fetchRepoApprovedPRs(username, repo string) map[int]bool {
+	cmd := exec.Command("gh", "pr", "list", "--repo", repo, "--author", username, "--state", "open", "--limit", "50", "--json", "number,reviewDecision,latestReviews")
+	var stdout bytes.Buffer
+	cmd.Stdout = &stdout
+	approved := make(map[int]bool)
+	if err := cmd.Run(); err != nil {
+		return approved
+	}
+
+	type Review struct {
+		State string `json:"state"`
+	}
+	type OpenPRDetail struct {
+		Number         int      `json:"number"`
+		ReviewDecision string   `json:"reviewDecision"`
+		LatestReviews  []Review `json:"latestReviews"`
+	}
+
+	var items []OpenPRDetail
+	if err := json.Unmarshal(stdout.Bytes(), &items); err != nil {
+		return approved
+	}
+
+	for _, item := range items {
+		if strings.EqualFold(item.ReviewDecision, "APPROVED") {
+			approved[item.Number] = true
+			continue
+		}
+		hasApproved := false
+		hasChangesRequested := false
+		for _, r := range item.LatestReviews {
+			if strings.EqualFold(r.State, "APPROVED") {
+				hasApproved = true
+			} else if strings.EqualFold(r.State, "CHANGES_REQUESTED") {
+				hasChangesRequested = true
+			}
+		}
+		if hasApproved && !hasChangesRequested {
+			approved[item.Number] = true
+		}
+	}
+	return approved
+}
+
 func fetchRepoPRs(username, repo string) ([]PRItem, error) {
 	cmd := exec.Command("gh", "search", "prs", "--author", username, "--repo", repo, "--limit", "100", "--json", "number,state,url")
 	var stdout bytes.Buffer
@@ -154,13 +198,42 @@ func buildWorkTable(username string, repos []TrackedRepo) (string, int, int, int
 			var approved []PRItem
 			var open []PRItem
 
-			repoApproved := approvedMap[tr.Repo]
+			repoApproved := make(map[int]bool)
+			if approvedMap[tr.Repo] != nil {
+				for num, ok := range approvedMap[tr.Repo] {
+					if ok {
+						repoApproved[num] = true
+					}
+				}
+			}
+			hasOpen := false
+			for _, item := range allPRs {
+				if strings.EqualFold(item.State, "open") {
+					hasOpen = true
+					break
+				}
+			}
+			if hasOpen {
+				for num, ok := range fetchRepoApprovedPRs(username, tr.Repo) {
+					if ok {
+						repoApproved[num] = true
+					}
+				}
+				for _, extraRepo := range tr.AdditionalRepos {
+					for num, ok := range fetchRepoApprovedPRs(username, extraRepo) {
+						if ok {
+							repoApproved[num] = true
+						}
+					}
+				}
+			}
+
 			for _, item := range allPRs {
 				st := strings.ToLower(item.State)
 				if st == "merged" {
 					merged = append(merged, item)
 				} else if st == "open" {
-					if repoApproved != nil && repoApproved[item.Number] {
+					if repoApproved[item.Number] {
 						approved = append(approved, item)
 					} else {
 						open = append(open, item)
