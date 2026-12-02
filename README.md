@@ -21,8 +21,6 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 | [meshery/meshsync](https://github.com/meshery/meshsync) | Kubernetes cluster discovery and NATS sync | Approved: [#646](https://github.com/meshery/meshsync/pull/646), Active: [#655](https://github.com/meshery/meshsync/pull/655), [#654](https://github.com/meshery/meshsync/pull/654), [#653](https://github.com/meshery/meshsync/pull/653), [#652](https://github.com/meshery/meshsync/pull/652), [#645](https://github.com/meshery/meshsync/pull/645), [#643](https://github.com/meshery/meshsync/pull/643) |
 | [meshery/meshery-operator](https://github.com/meshery/meshery-operator) | Kubernetes operator for MeshSync and Broker | Active: [#981](https://github.com/meshery/meshery-operator/pull/981) |
 | [OneBusAway/maglev](https://github.com/OneBusAway/maglev) | Real-time transit API and GTFS backend in Go | Active: [#2278](https://github.com/OneBusAway/maglev/pull/2278) |
-| [kubeflow/hub](https://github.com/kubeflow/hub) | Kubeflow Model Registry and Catalog | Active: [#3517](https://github.com/kubeflow/hub/pull/3517) |
-| [kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) | Kubernetes virtualization API and runtime | Active: [#20118](https://github.com/kubevirt/kubevirt/pull/20118), [#20046](https://github.com/kubevirt/kubevirt/pull/20046), [#20045](https://github.com/kubevirt/kubevirt/pull/20045), [#20028](https://github.com/kubevirt/kubevirt/pull/20028), [#20006](https://github.com/kubevirt/kubevirt/pull/20006), [#19982](https://github.com/kubevirt/kubevirt/pull/19982), [#19971](https://github.com/kubevirt/kubevirt/pull/19971) |
 | [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | Declarative GitOps continuous delivery for Kubernetes | 4 merged PRs ([#31191](https://github.com/argoproj/argo-cd/pull/31191), [#31153](https://github.com/argoproj/argo-cd/pull/31153), [#31150](https://github.com/argoproj/argo-cd/pull/31150), [#31132](https://github.com/argoproj/argo-cd/pull/31132)), Approved: [#31190](https://github.com/argoproj/argo-cd/pull/31190), Active: [#31192](https://github.com/argoproj/argo-cd/pull/31192), [#31155](https://github.com/argoproj/argo-cd/pull/31155), [#31154](https://github.com/argoproj/argo-cd/pull/31154), [#31131](https://github.com/argoproj/argo-cd/pull/31131) |
 | [google/adk-go](https://github.com/google/adk-go) | Go Agent Development Kit | 5 merged PRs ([#1470](https://github.com/google/adk-go/pull/1470), [#1353](https://github.com/google/adk-go/pull/1353), [#1351](https://github.com/google/adk-go/pull/1351), [#1349](https://github.com/google/adk-go/pull/1349), [#1320](https://github.com/google/adk-go/pull/1320)) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | CI/CD reliability agent runtime | 5 merged PRs ([#7028](https://github.com/Tracer-Cloud/opensre/pull/7028), [#7025](https://github.com/Tracer-Cloud/opensre/pull/7025), [#7018](https://github.com/Tracer-Cloud/opensre/pull/7018), [#7001](https://github.com/Tracer-Cloud/opensre/pull/7001), [#6997](https://github.com/Tracer-Cloud/opensre/pull/6997)) |
@@ -37,7 +35,7 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 | :--- | :--- |
 | Merged Upstream PRs | 25 |
 | Approved Upstream PRs | 2 |
-| In-flight Upstream PRs | 34 |
+| In-flight Upstream PRs | 26 |
 | Tracked Ecosystems | Go, Postgres, Linux/KVM, Kubernetes |
 <!--STATS:END-->
 
