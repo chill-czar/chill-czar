@@ -17,7 +17,7 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 <!--WORK:START-->
 | Repository | Focus | Upstream Status |
 | :--- | :--- | :--- |
-| [lima-vm/lima](https://github.com/lima-vm/lima) | Linux VMs on macOS/Linux, container runtimes | 10 merged PRs ([#5899](https://github.com/lima-vm/lima/pull/5899), [#5889](https://github.com/lima-vm/lima/pull/5889), [#5887](https://github.com/lima-vm/lima/pull/5887), [#5886](https://github.com/lima-vm/lima/pull/5886), [#5856](https://github.com/lima-vm/lima/pull/5856), [#5853](https://github.com/lima-vm/lima/pull/5853), [#5851](https://github.com/lima-vm/lima/pull/5851), [#5840](https://github.com/lima-vm/lima/pull/5840), [#5839](https://github.com/lima-vm/lima/pull/5839), [#5837](https://github.com/lima-vm/lima/pull/5837)), Active: [#5922](https://github.com/lima-vm/lima/pull/5922), [#5920](https://github.com/lima-vm/lima/pull/5920), [#5919](https://github.com/lima-vm/lima/pull/5919), [#5897](https://github.com/lima-vm/lima/pull/5897), [#5885](https://github.com/lima-vm/lima/pull/5885), [#5884](https://github.com/lima-vm/lima/pull/5884), [#5857](https://github.com/lima-vm/lima/pull/5857), [#5855](https://github.com/lima-vm/lima/pull/5855), [#5854](https://github.com/lima-vm/lima/pull/5854), [#5852](https://github.com/lima-vm/lima/pull/5852), [#5850](https://github.com/lima-vm/lima/pull/5850), [#5834](https://github.com/lima-vm/lima/pull/5834) |
+| [lima-vm/lima](https://github.com/lima-vm/lima) | Linux VMs on macOS/Linux, container runtimes | 12 merged PRs ([#5899](https://github.com/lima-vm/lima/pull/5899), [#5897](https://github.com/lima-vm/lima/pull/5897), [#5889](https://github.com/lima-vm/lima/pull/5889), [#5887](https://github.com/lima-vm/lima/pull/5887), [#5886](https://github.com/lima-vm/lima/pull/5886), [#5884](https://github.com/lima-vm/lima/pull/5884), [#5856](https://github.com/lima-vm/lima/pull/5856), [#5853](https://github.com/lima-vm/lima/pull/5853), [#5851](https://github.com/lima-vm/lima/pull/5851), [#5840](https://github.com/lima-vm/lima/pull/5840), [#5839](https://github.com/lima-vm/lima/pull/5839), [#5837](https://github.com/lima-vm/lima/pull/5837)), Active: [#5922](https://github.com/lima-vm/lima/pull/5922), [#5920](https://github.com/lima-vm/lima/pull/5920), [#5919](https://github.com/lima-vm/lima/pull/5919), [#5885](https://github.com/lima-vm/lima/pull/5885), [#5857](https://github.com/lima-vm/lima/pull/5857), [#5855](https://github.com/lima-vm/lima/pull/5855), [#5854](https://github.com/lima-vm/lima/pull/5854), [#5852](https://github.com/lima-vm/lima/pull/5852), [#5850](https://github.com/lima-vm/lima/pull/5850), [#5834](https://github.com/lima-vm/lima/pull/5834) |
 | [meshery/meshsync](https://github.com/meshery/meshsync) | Kubernetes cluster discovery and NATS sync | Approved: [#646](https://github.com/meshery/meshsync/pull/646), Active: [#655](https://github.com/meshery/meshsync/pull/655), [#654](https://github.com/meshery/meshsync/pull/654), [#653](https://github.com/meshery/meshsync/pull/653), [#652](https://github.com/meshery/meshsync/pull/652), [#643](https://github.com/meshery/meshsync/pull/643) |
 | [meshery/meshery-operator](https://github.com/meshery/meshery-operator) | Kubernetes operator for MeshSync and Broker | Active: [#981](https://github.com/meshery/meshery-operator/pull/981) |
 | [OneBusAway/maglev](https://github.com/OneBusAway/maglev) | Real-time transit API and GTFS backend in Go | 13 merged PRs ([#2424](https://github.com/OneBusAway/maglev/pull/2424), [#2423](https://github.com/OneBusAway/maglev/pull/2423), [#2421](https://github.com/OneBusAway/maglev/pull/2421), [#2420](https://github.com/OneBusAway/maglev/pull/2420), [#2343](https://github.com/OneBusAway/maglev/pull/2343), [#2342](https://github.com/OneBusAway/maglev/pull/2342), [#2341](https://github.com/OneBusAway/maglev/pull/2341), [#2340](https://github.com/OneBusAway/maglev/pull/2340), [#2339](https://github.com/OneBusAway/maglev/pull/2339), [#2338](https://github.com/OneBusAway/maglev/pull/2338), [#2337](https://github.com/OneBusAway/maglev/pull/2337), [#2311](https://github.com/OneBusAway/maglev/pull/2311), [#2278](https://github.com/OneBusAway/maglev/pull/2278)), Active: [#2422](https://github.com/OneBusAway/maglev/pull/2422) |
@@ -33,9 +33,9 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 <!--STATS:START-->
 | Metric | Count |
 | :--- | :--- |
-| Merged Upstream PRs | 41 |
+| Merged Upstream PRs | 43 |
 | Approved Upstream PRs | 3 |
-| In-flight Upstream PRs | 20 |
+| In-flight Upstream PRs | 18 |
 | Tracked Ecosystems | Go, Postgres, Linux/KVM, Kubernetes |
 <!--STATS:END-->
 
@@ -50,5 +50,5 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 if you maintain a go project and have backlog issues you haven't had time to touch, ping me. i'm good for tracing runtime bugs by reading code, fixing leaks and race conditions, and writing internal infra or observability tooling.
 
 <sub><!--SYNC:START-->
-Last synced: 2026-12-18 04:19 UTC
+Last synced: 2026-12-18 12:00 UTC
 <!--SYNC:END--></sub>
