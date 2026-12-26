@@ -50,5 +50,5 @@ an all-in-one real-time collaboration workspace uniting document editing, intera
 if you maintain a go project and have backlog issues you haven't had time to touch, ping me. i'm good for tracing runtime bugs by reading code, fixing leaks and race conditions, and writing internal infra or observability tooling.
 
 <sub><!--SYNC:START-->
-Last synced: 2026-12-25 04:57 UTC
+Last synced: 2026-12-26 04:55 UTC
 <!--SYNC:END--></sub>
